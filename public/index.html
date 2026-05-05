@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Chat App</title>
+        <link rel="icon" href="/img/favicon.png">
+        <link rel="stylesheet" href="/css/styles.min.css">
+    </head>
+    <body>
+        <div class="centered-form">
+            <div class="centered-form-box">
+                <h1>Join a chat room</h1>
+                <form id="join-form">
+                    <label>Display name</label>
+                    <input type="text" name="username" id="name" placeholder="Display name" required>
+                    <label>Room</label>
+                    <input type="text" name="room" id="room" placeholder="Room name" required>
+                    <button>Join</button>
+                </form>
+            </div>
+        </div>
+        <script src="/socket.io/socket.io.js"></script>
+        <script src="/js/index.js"></script>
+    </body>
+</html>
